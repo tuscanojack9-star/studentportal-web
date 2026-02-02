@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    background: #f4f6f8;
+}
+
+form, .dashboard {
+    width: 350px;
+    margin: 100px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    background: #2c7be5;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1a5bb8;
+}
+
+.logout {
+    display: inline-block;
+    margin-top: 10px;
+    color: red;
+}
